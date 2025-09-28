@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mock Interview - Interview Session</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="nav-container">
+        <a href="resume-upload.html" class="nav-btn">
+            <i class="fas fa-arrow-left"></i> Back to Upload
+        </a>
+    </div>
+    
+    <div class="container">
+        <div class="interview-container">
+            <!-- Interview Header -->
+            <div class="interview-header">
+                <div class="ai-avatar">
+                    <i class="fas fa-robot" id="aiIcon"></i>
+                    <div class="voice-indicator" id="voiceIndicator">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                </div>
+                <div class="interview-info">
+                    <h1>AI Mock Interview</h1>
+                    <p>Question <span id="currentQuestion">1</span> of <span id="totalQuestions">10</span></p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question Display -->
+            <div class="question-section">
+                <div class="question-card" id="questionCard">
+                    <div class="question-content">
+                        <h2 id="questionText">Tell me about yourself and your professional background.</h2>
+                        <div class="question-timer">
+                            <i class="fas fa-clock"></i>
+                            <span id="timer">2:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Response Section -->
+            <div class="response-section">
+                <div class="response-input">
+                    <textarea 
+                        id="responseTextarea" 
+                        placeholder="Type your response here... (or use voice recording)"
+                        rows="6"
+                    ></textarea>
+                    <div class="input-actions">
+                        <button class="btn-secondary" id="voiceRecordBtn">
+                            <i class="fas fa-microphone"></i> Record Voice
+                        </button>
+                        <button class="btn-secondary" id="clearBtn">
+                            <i class="fas fa-eraser"></i> Clear
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn-secondary" id="skipBtn">
+                    <i class="fas fa-forward"></i> Skip Question
+                </button>
+                <button class="btn-primary" id="submitBtn">
+                    <i class="fas fa-paper-plane"></i> Submit Answer
+                </button>
+            </div>
+
+            <!-- Interview Tips -->
+            <div class="interview-tips">
+                <h4><i class="fas fa-lightbulb"></i> Interview Tips</h4>
+                <ul>
+                    <li>Be specific and provide examples from your experience</li>
+                    <li>Structure your answer with clear points</li>
+                    <li>Show enthusiasm and confidence</li>
+                    <li>Ask clarifying questions if needed</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Voice Recording Modal -->
+    <div class="modal" id="voiceModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Voice Recording</h3>
+                <button class="close-btn" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="recording-visualizer">
+                    <div class="wave-container">
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                    </div>
+                </div>
+                <p id="recordingStatus">Click the microphone to start recording</p>
+                <div class="recording-controls">
+                    <button class="btn-primary" id="startRecording">
+                        <i class="fas fa-microphone"></i> Start Recording
+                    </button>
+                    <button class="btn-secondary" id="stopRecording" style="display: none;">
+                        <i class="fas fa-stop"></i> Stop Recording
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

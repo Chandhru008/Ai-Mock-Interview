@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mock Interview - Upload Resume</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="nav-container">
+        <a href="voice-selection.html" class="nav-btn">
+            <i class="fas fa-arrow-left"></i> Back to Voice Selection
+        </a>
+    </div>
+    
+    <div class="container">
+        <div class="upload-container">
+            <div class="logo-section">
+                <i class="fas fa-file-upload"></i>
+                <h1>Upload Your Resume</h1>
+                <p>Upload your resume to help our AI create personalized interview questions based on your experience and skills.</p>
+            </div>
+            
+            <form id="uploadForm">
+                <div class="upload-area" id="uploadArea">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <h3>Drag & Drop Your Resume</h3>
+                    <p>or click to browse files</p>
+                    <input type="file" class="file-input" id="fileInput" accept=".pdf,.doc,.docx,.txt" required>
+                    <button type="button" class="btn-secondary">Choose File</button>
+                </div>
+                
+                <div class="file-info" id="fileInfo">
+                    <i class="fas fa-check-circle"></i>
+                    <span class="file-name"></span>
+                    <span class="file-size"></span>
+                </div>
+                
+                <div class="upload-requirements">
+                    <h4><i class="fas fa-info-circle"></i> Supported Formats:</h4>
+                    <ul>
+                        <li>PDF (.pdf)</li>
+                        <li>Microsoft Word (.doc, .docx)</li>
+                        <li>Text files (.txt)</li>
+                    </ul>
+                    <p><strong>Maximum file size:</strong> 10MB</p>
+                </div>
+                
+                <button type="submit" class="btn-primary">
+                    <i class="fas fa-rocket"></i> Start Mock Interview
+                </button>
+            </form>
+            
+            <div class="privacy-notice">
+                <p><i class="fas fa-shield-alt"></i> Your resume is processed securely and will not be shared with third parties. It's only used to generate relevant interview questions.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
